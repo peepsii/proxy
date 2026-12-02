@@ -3,3 +3,6 @@ logs/
 .idea/
 .DS_Store
 config.json
+coverage.out
+/proxy
+/proxy.exe

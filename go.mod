@@ -1,6 +1,6 @@
-module main
+module github.com/peepsii/proxy
 
-go 1.22.4
+go 1.24.0
 
 require github.com/charmbracelet/log v0.4.0
 
