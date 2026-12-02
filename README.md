@@ -109,8 +109,6 @@ Continuous integration (GitHub Actions) runs on every push and pull request:
 - **Vulnerability check**: `govulncheck`.
 - **CodeQL**: static security analysis, also run weekly.
 
-Dependabot keeps Go modules and GitHub Actions up to date.
-
 ## Warning
 
 This proxy is designed for educational and testing purposes. It is not recommended for production use without a thorough security review and appropriate modifications.
